@@ -29,5 +29,6 @@ Use these MVP defaults:
 
 - Prefer small, runnable changes.
 - Keep docs aligned with the ADR when architecture decisions change.
+- Save accepted implementation plans and architecture decisions under `docs/decisions/` using a dated filename.
 - Add tests for behavior that can regress.
 - Preserve historical planning docs unless the user asks for a rewrite.
