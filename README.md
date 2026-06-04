@@ -1,8 +1,27 @@
 # Career Ops Platform
 
-Personal career operations platform for tracking job applications, capturing job links and recruiter messages, and growing into a practical automation sandbox.
+A personal career operations platform built with FastAPI, PostgreSQL, Docker, and Telegram.
 
 The project should be useful first, portfolio-worthy second, and educational throughout.
+
+## Planned Capabilities
+
+- Job application tracking
+- Recruiter CRM
+- AI-assisted job analysis
+- Google Sheets synchronization
+- Secure VPS deployment
+- Event-driven workflow automation
+
+## Tech Stack
+
+- Python
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Alembic
+- Docker Compose
+- Telegram Bot API
 
 ## Canonical Docs
 

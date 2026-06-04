@@ -6,7 +6,7 @@ from pydantic import BaseModel
 
 class Settings(BaseModel):
     app_env: str = "local"
-    database_url: str = "postgresql+psycopg://career_ops:career_ops@db:5432/career_ops"
+    database_url: str = "postgresql+psycopg://career_ops:your_password_here@db:5432/career_ops"
 
     @classmethod
     def from_env(cls) -> "Settings":

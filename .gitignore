@@ -1,16 +1,46 @@
+# Environment
 .env
+.env.*
+!.env.example
+
+# Python
 .venv/
+venv/
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+
+# Testing
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
 .coverage
 htmlcov/
+
+# Type checking / linting
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts
 *.egg-info/
 build/
 dist/
 
-.DS_Store
+# IDEs
+.idea/
+.vscode/
 
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database / local runtime
 postgres-data/
+
+# Logs
+*.log
+
+# Alembic
+alembic.ini.bak
+
+# Misc
+.cache/
